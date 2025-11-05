@@ -1,0 +1,17 @@
+.header-wrapper {
+	color: red; 
+	height: 100px; 
+	border: solid 1px";
+}
+
+.content-wrapper {
+	 color: green;
+	 height: 100px;
+	 border: solid 1px"
+}
+
+.footer-wrapper {
+	 color: black;
+	 height: 100px;
+	 border: solid 1px"
+}

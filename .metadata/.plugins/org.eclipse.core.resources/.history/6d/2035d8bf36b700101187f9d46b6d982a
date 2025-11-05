@@ -1,0 +1,18 @@
+<html>
+<header>
+	<link rel="stylesheet" href="mystyle.css">
+</header>
+<body>
+	<div class="page-wrapper">
+		<div class="header-wrapper" style="color: red; height: 100px; border: solid 1px">
+			<div class="header">AQUI va la cabecera</div>
+		</div>
+		<div class="content-wrapper" style="color: green; height: 100px; border: solid 1px">
+			<div class="content">AQUI va el contenido</div>
+		</div>
+		<div class="footer-wrapper" style="color: black; height: 100px; border: solid 1px">
+			<div class="footer">AQUI va el pie</div>
+		</div>
+	</div>
+<body>
+</html>

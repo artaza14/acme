@@ -1,0 +1,13 @@
+.skewed-header-content {
+  width: 1000px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skewed-header-wrapper {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  width: 100vw;
+}

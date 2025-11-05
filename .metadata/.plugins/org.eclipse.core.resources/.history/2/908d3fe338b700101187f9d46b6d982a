@@ -1,0 +1,22 @@
+# Introducción
+
+En este ejercicio lo que tenemos crear/proponer es la estructura de fichero css/html del proyecto y el árbol de navegación.
+
+# Ejercicio es contestar a las preguntas anteriores
+  
+  * el árbol de navegación del site es el siguiente (Es decir todas las páginas están enlazadas con todas)
+  
+![capas](./resources/navegacion.png)
+  
+   * La estructura de htmls y css podría ser la siguiente. Una página html por cada una de las páginas y que importar una css común para los estilos comunes y una css para cada página para los estilos particulares
+   
+   
+![estructura](./resources/estructura.png)
+
+Una vez hemos hecho este plantemiento, para crear una primera versión de la página web about podríamos tener un hmtl similar al siguiente
+
+```
+
+
+
+```

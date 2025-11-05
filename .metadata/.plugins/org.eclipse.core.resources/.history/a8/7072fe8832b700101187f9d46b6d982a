@@ -1,0 +1,23 @@
+# Introducción
+
+ * Qué estructura planterías para replicar la web?
+
+# Ejercicio es contestar a la preguntas anterior
+  
+ * Crearía una primera página como la de about y luego la usaría de plantilla para replicar las otras dos de menú y contact. Una vez terminado esto crearía la home a partir de lo aprendido en las otras tres.
+ 
+ * La estructura de la primera página sería algo como lo siguiente
+ 
+ ```html
+  <div>
+    <div class="header-wrapper" style="color:red; height:100px; border: solid 1px">
+        <div class="header">AQUI va la cabecera</div>
+    </div>
+    <div class="content-wrapper" style="color:green; height:100px; border: solid 1px">
+        <div class="content">AQUI va el contenido</div>
+    </div>
+    <div class="footer-wrapper" style="color:black; height:100px; border: solid 1px">
+        <div class="footer">AQUI va el pie</div>
+    </div>
+  </div>
+  ```

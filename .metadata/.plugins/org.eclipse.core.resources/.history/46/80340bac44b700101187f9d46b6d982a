@@ -1,0 +1,27 @@
+.skewed-header-content {
+  width: 1000px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skewed-header-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.links-wrapper {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-link {
+  width: 70px;
+  text-align: center;
+}
+
+body {
+  margin: 0px;
+  font-family: 'Roboto', sans-serif;
+}
+
